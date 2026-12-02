@@ -1,0 +1,16 @@
+/* ==========================================================================
+   ENCABEZADO  ·  styles/sections/header.css
+   ========================================================================== */
+
+.site-header { position: sticky; top: 0; z-index: 10; background: rgb(247 248 244 / 94%); backdrop-filter: blur(14px); border-bottom: 1px solid rgb(33 59 57 / 7%); }
+.header-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.brand { display: inline-flex; gap: 11px; align-items: center; flex-shrink: 0; }
+.brand-mark { width: 39px; height: 39px; display: grid; place-items: center; color: var(--green); }
+.brand-mark svg { width: 100%; }
+.brand-copy { display: grid; line-height: 1.25; gap: 3px; }
+.brand-copy strong { font-family: var(--display); font-size: 13px; letter-spacing: -.025em; }
+.brand-copy > span { color: var(--muted); font-size: 11px; letter-spacing: .05em; }
+.primary-nav { display: flex; align-items: center; gap: 31px; font-size: 12px; font-weight: 600; color: #536660; }
+.primary-nav > a:not(.button) { transition: color .2s ease; }
+.primary-nav > a:not(.button):hover { color: var(--green); }
+.menu-toggle { display: none; }

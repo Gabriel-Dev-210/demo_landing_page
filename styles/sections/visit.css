@@ -1,0 +1,19 @@
+/* ==========================================================================
+   PRIMERA CONSULTA  ·  styles/sections/visit.css
+   ========================================================================== */
+
+.visit { background: #f4f5ef; }
+.centered-heading { max-width: 650px; margin: 0 auto 55px; text-align: center; }
+.centered-heading .eyebrow { margin-bottom: 16px; }
+.centered-heading .section-intro { max-width: 420px; margin: 17px auto 0; }
+.visit-steps { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #dce2d8; border-bottom: 1px solid #dce2d8; }
+.visit-step { display: flex; gap: 17px; min-height: 169px; padding: 28px 24px 26px 0; border-right: 1px solid #dce2d8; }
+.visit-step + .visit-step { padding-left: 24px; }
+.visit-step:last-child { border-right: 0; }
+.step-number { color: #557046; font-family: var(--serif); font-size: 22px; font-style: italic; }
+.visit-step h3 { margin: 4px 0 9px; font-family: var(--display); font-size: 14px; font-weight: 600; }
+.visit-step p { margin-bottom: 0; color: var(--ink-soft); font-size: 11px; line-height: 1.8; }
+.privacy-reminder { width: fit-content; margin: 22px auto 0; padding: 9px 14px; border: 1px solid #dbe2d5; border-radius: 3px; color: #5f7068; font-size: 10px; line-height: 1.65; text-align: center; }
+.privacy-reminder span { margin-right: 6px; color: var(--green); }
+.visit-cta { margin: 18px 0 0; text-align: center; }
+.visit-cta .text-link { font-size: 11px; }

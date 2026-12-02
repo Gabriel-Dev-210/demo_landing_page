@@ -1,0 +1,12 @@
+/* ==========================================================================
+   PIE DE PÁGINA  ·  styles/sections/footer.css
+   ========================================================================== */
+
+.site-footer { padding: 29px 0 21px; background: #f7f8f4; }
+.footer-main { display: flex; align-items: center; gap: 40px; padding-bottom: 24px; }
+.footer-main > p { margin: 0 auto 0 0; color: var(--muted); font-size: 10px; }
+.footer-wa { display: inline-flex; align-items: center; gap: 7px; min-height: 28px; color: var(--wa); font-size: 10px; font-weight: 700; }
+.footer-wa:hover { color: var(--wa-dark); }
+.footer-wa .wa-icon { width: 14px; height: 14px; }
+.back-top { display: inline-flex; align-items: center; min-height: 28px; color: var(--green); font-size: 10px; font-weight: 700; }
+.footer-legal { display: flex; justify-content: space-between; gap: 18px; padding-top: 17px; border-top: 1px solid var(--line); color: #66736e; font-size: 10px; }

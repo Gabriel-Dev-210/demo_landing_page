@@ -1,0 +1,20 @@
+/* ==========================================================================
+   SOBRE LA ESPECIALISTA  ·  styles/sections/doctor.css
+   ========================================================================== */
+
+.doctor { background: var(--paper); }
+.doctor-grid { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 8%; }
+.doctor-copy { padding: 10px 0; }
+.doctor-copy .eyebrow { margin-bottom: 17px; }
+.doctor-copy h2 { margin-bottom: 20px; }
+.doctor-copy .body-copy { max-width: 500px; }
+.credentials { display: flex; gap: 28px; margin-top: 28px; }
+.credential { display: flex; align-items: flex-start; gap: 10px; }
+.credential-icon { color: #8ba46d; font-size: 16px; }
+.credential strong, .credential small { display: block; }
+.credential strong { font-family: var(--display); font-size: 10px; }
+.credential small { margin-top: 4px; color: var(--muted); font-size: 10px; }
+.doctor-photo-wrap { position: relative; width: 100%; max-width: 430px; height: 475px; margin-left: auto; background: #d8e1d8; }
+.doctor-photo-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.photo-label { position: absolute; right: -20px; bottom: 21px; padding: 13px 17px; background: var(--lime); color: var(--green-dark); font-size: 10px; font-weight: 700; }
+.doctor-spark { position: absolute; top: -23px; right: -25px; color: #9eb47a; font-size: 42px; }

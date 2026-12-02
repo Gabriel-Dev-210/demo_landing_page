@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gabriel-dev-210.github.io/demo_landing_page/sitemap.xml

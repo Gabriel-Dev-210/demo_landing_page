@@ -1,0 +1,35 @@
+/* ==========================================================================
+   HERO / PORTADA  ·  styles/sections/hero.css
+   ========================================================================== */
+
+.hero { position: relative; overflow: hidden; padding-top: 66px; padding-bottom: 28px; }
+.hero-grid { display: grid; grid-template-columns: 1.02fr .98fr; align-items: center; gap: 7%; min-height: 500px; }
+.hero-copy { max-width: 570px; padding: 8px 0 28px; position: relative; z-index: 1; }
+.hero-description { max-width: 470px; margin-bottom: 29px; color: var(--ink-soft); font-size: 15px; line-height: 1.85; }
+.hero-actions { display: flex; align-items: center; gap: 25px; flex-wrap: wrap; }
+.hero-note { display: flex; align-items: center; gap: 10px; max-width: 370px; margin-top: 34px; color: #66736e; font-size: 11px; }
+.note-icon { width: 26px; height: 26px; flex-shrink: 0; display: grid; place-items: center; border: 1px solid #d5dece; border-radius: 50%; color: var(--green); font-size: 14px; }
+.note-icon-wa { border-color: #cbe7d5; background: #eaf7ef; color: var(--wa); }
+.note-icon .wa-icon { width: 13px; height: 13px; }
+.hero-visual { position: relative; width: min(100%, 480px); margin-left: auto; }
+.hero-image-wrap { position: relative; z-index: 1; width: 86%; height: 485px; margin-left: auto; overflow: hidden; border-radius: 210px 210px 7px 7px; background: #d8e2d9; }
+.hero-image-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.image-wash { position: absolute; inset: 45% 0 0; background: linear-gradient(0deg, rgb(29 55 49 / 39%), transparent); }
+.image-caption { position: absolute; right: 13px; bottom: 18px; left: 13px; z-index: 2; display: flex; align-items: center; gap: 11px; padding: 14px 16px; border: 1px solid rgb(255 255 255 / 27%); border-radius: 5px; background: rgb(255 255 250 / 94%); }
+.caption-icon { display: grid; place-items: center; width: 33px; height: 33px; border-radius: 50%; background: #e5eddc; color: var(--green); font-size: 21px; }
+.image-caption strong, .image-caption small { display: block; }
+.image-caption strong { font-family: var(--display); font-size: 11px; }
+.image-caption small { margin-top: 2px; color: var(--muted); font-size: 10px; }
+.orbit { position: absolute; border: 1px solid #c9d6c6; border-radius: 50%; }
+.orbit-one { width: 110px; height: 110px; top: 26px; left: -9px; }
+.orbit-two { width: 167px; height: 167px; top: -4px; left: -37px; border-color: #e0e6db; }
+.hero-stamp { position: absolute; right: -9px; bottom: 32px; z-index: 2; display: grid; place-items: center; width: 93px; height: 93px; border-radius: 50%; background: var(--lime); color: var(--green-dark); }
+.hero-stamp svg { position: absolute; inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); animation: rotate 35s linear infinite; }
+.hero-stamp text { fill: currentColor; font-family: var(--sans); font-size: 7px; font-weight: 700; letter-spacing: 1.3px; }
+.hero-stamp > span { font-size: 23px; }
+.hero-decoration { position: absolute; color: #a0b57a; }
+.decoration-a { top: 77px; right: -9px; font-size: 34px; }
+.decoration-b { bottom: 61px; left: -30px; font-size: 60px; line-height: 1; }
+.hero-bottom { display: flex; align-items: center; gap: 17px; margin-top: 16px; color: #66736e; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+.hero-bottom-line { width: 38px; height: 1px; background: #bdc9bc; }
+@keyframes rotate { to { transform: rotate(360deg); } }

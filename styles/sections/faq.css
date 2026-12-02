@@ -1,0 +1,16 @@
+/* ==========================================================================
+   PREGUNTAS FRECUENTES  ·  styles/sections/faq.css
+   ========================================================================== */
+
+.faq { background: var(--paper); }
+.faq-grid { display: grid; grid-template-columns: .7fr 1.3fr; gap: 12%; }
+.faq-intro h2 { margin-bottom: 19px; }
+.faq-intro > p:not(.eyebrow) { max-width: 290px; margin-bottom: 21px; color: var(--ink-soft); font-size: 12px; line-height: 1.85; }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list details:first-child { border-top: 1px solid var(--line); }
+.faq-list summary { position: relative; padding: 20px 34px 20px 0; cursor: pointer; list-style: none; font-family: var(--display); font-size: 13px; font-weight: 600; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after, .faq-list summary::before { position: absolute; top: 50%; right: 4px; width: 13px; height: 1px; content: ""; background: var(--green); transition: transform .2s; }
+.faq-list summary::after { transform: rotate(90deg); }
+.faq-list details[open] summary::after { transform: rotate(0); }
+.faq-list details p { max-width: 620px; margin: -3px 35px 20px 0; color: var(--ink-soft); font-size: 12px; line-height: 1.8; }

@@ -1,0 +1,43 @@
+/* ==========================================================================
+   BASE  ·  styles/base.css
+   Variables, reset, utilidades y estructura común.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+  --ink: #213b39;
+  --ink-soft: #506663;
+  --muted: #66736e;
+  --green: #2e625b;
+  --green-dark: #214a45;
+  --green-light: #dce9df;
+  --wa: #0f7a40;
+  --wa-dark: #0a5c30;
+  --wa-soft: #e6f6ec;
+  --lime: #d5e59d;
+  --cream: #f7f8f4;
+  --paper: #fffefa;
+  --line: #e3e8df;
+  --gutter: 32px;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "DM Sans", Arial, sans-serif;
+  --display: "Manrope", "DM Sans", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 94px; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #4e7a3f; outline-offset: 3px; }
+.container { width: min(1160px, calc(100% - 2 * var(--gutter))); margin-inline: auto; }
+.section { padding: 96px 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.svg-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.skip-link { position: fixed; top: 10px; left: 10px; z-index: 20; padding: 10px 16px; background: white; border-radius: 6px; transform: translateY(-150%); }
+.skip-link:focus { transform: translateY(0); }
+
+/* Aviso cuando JavaScript está desactivado. */
+.no-js-note { width: min(560px, calc(100% - 40px)); margin: 40px auto; padding: 18px 22px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); color: var(--ink-soft); font-size: 14px; text-align: center; }
